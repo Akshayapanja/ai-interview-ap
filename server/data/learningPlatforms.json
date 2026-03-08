@@ -1,0 +1,73 @@
+{
+  "platformsBySkill": {
+    "javascript": [
+      { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+      { "name": "Udemy", "url": "https://www.udemy.com/" },
+      { "name": "MDN Web Docs", "url": "https://developer.mozilla.org/" }
+    ],
+    "react": [
+      { "name": "React Official Docs", "url": "https://react.dev/" },
+      { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+      { "name": "Udemy", "url": "https://www.udemy.com/" }
+    ],
+    "node": [
+      { "name": "Node.js Official", "url": "https://nodejs.org/" },
+      { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" }
+    ],
+    "sql": [
+      { "name": "Coursera", "url": "https://www.coursera.org/" },
+      { "name": "DataCamp", "url": "https://www.datacamp.com/" },
+      { "name": "W3Schools SQL", "url": "https://www.w3schools.com/sql/" }
+    ],
+    "python": [
+      { "name": "Coursera", "url": "https://www.coursera.org/" },
+      { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+      { "name": "Real Python", "url": "https://realpython.com/" }
+    ],
+    "docker": [
+      { "name": "Docker Docs", "url": "https://docs.docker.com/" },
+      { "name": "Udemy", "url": "https://www.udemy.com/" }
+    ],
+    "kubernetes": [
+      { "name": "Kubernetes Docs", "url": "https://kubernetes.io/docs/" },
+      { "name": "Coursera", "url": "https://www.coursera.org/" }
+    ],
+    "aws": [
+      { "name": "AWS Training", "url": "https://aws.amazon.com/training/" },
+      { "name": "A Cloud Guru", "url": "https://acloudguru.com/" }
+    ],
+    "tableau": [
+      { "name": "Tableau Training", "url": "https://www.tableau.com/learn" },
+      { "name": "Coursera", "url": "https://www.coursera.org/" }
+    ],
+    "excel": [
+      { "name": "Coursera", "url": "https://www.coursera.org/" },
+      { "name": "LinkedIn Learning", "url": "https://www.linkedin.com/learning/" }
+    ],
+    "statistics": [
+      { "name": "Khan Academy", "url": "https://www.khanacademy.org/" },
+      { "name": "Coursera", "url": "https://www.coursera.org/" }
+    ],
+    "testing": [
+      { "name": "Udemy", "url": "https://www.udemy.com/" },
+      { "name": "Test Automation University", "url": "https://testautomationu.applitools.com/" }
+    ],
+    "selenium": [
+      { "name": "Selenium Docs", "url": "https://www.selenium.dev/documentation/" },
+      { "name": "Udemy", "url": "https://www.udemy.com/" }
+    ],
+    "terraform": [
+      { "name": "HashiCorp Learn", "url": "https://developer.hashicorp.com/terraform/tutorials" }
+    ],
+    "ci/cd": [
+      { "name": "Jenkins", "url": "https://www.jenkins.io/doc/" },
+      { "name": "GitHub Actions Docs", "url": "https://docs.github.com/en/actions" }
+    ]
+  },
+  "default": [
+    { "name": "Coursera", "url": "https://www.coursera.org/" },
+    { "name": "Udemy", "url": "https://www.udemy.com/" },
+    { "name": "freeCodeCamp", "url": "https://www.freecodecamp.org/" },
+    { "name": "LinkedIn Learning", "url": "https://www.linkedin.com/learning/" }
+  ]
+}

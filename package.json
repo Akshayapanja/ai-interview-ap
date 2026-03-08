@@ -1,0 +1,12 @@
+{
+  "name": "ai-interview",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Mock Interview Application",
+  "engines": {
+    "node": "20.x"
+  },
+  "devDependencies": {
+    "vercel": "^50.28.0"
+  }
+}
