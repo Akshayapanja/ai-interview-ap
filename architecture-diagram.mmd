@@ -1,0 +1,75 @@
+graph TB
+    subgraph Client["Client Layer (Browser)"]
+        Landing["Landing.jsx<br/>Home Page"]
+        Upload["UploadResume.jsx<br/>Resume Upload"]
+        MatchResult["MatchResult.jsx<br/>Skill Matching"]
+        Interview["Interview.jsx<br/>Interview Session"]
+        Report["Report.jsx<br/>Final Report"]
+    end
+
+    subgraph Frontend["Frontend (React + Vite)"]
+        Router["React Router<br/>Client-side Routing"]
+        StateMgmt["React State<br/>useState/useEffect"]
+        VoiceFeatures["Voice Features<br/>TTS/STT"]
+    end
+
+    subgraph Backend["Backend (Express.js)"]
+        API["Express Server<br/>Port 3001"]
+        ResumeRoute["/api/resume<br/>Resume Router"]
+        RolesRoute["/api/roles<br/>Roles Router"]
+        MatchRoute["/api/match<br/>Match Router"]
+        InterviewRoute["/api/interview<br/>Interview Router"]
+    end
+
+    subgraph Services["Service Layer"]
+        ResumeParser["resumeParser.js<br/>PDF Parsing"]
+        InterviewService["interviewService.js<br/>Session Management"]
+        OllamaService["ollama.js<br/>AI Integration"]
+    end
+
+    subgraph AI["AI Layer"]
+        OllamaAPI["Ollama API<br/>localhost:11434"]
+        Model["LLM Model<br/>llama3.2"]
+    end
+
+    subgraph Storage["Storage"]
+        SessionMap["In-Memory Map<br/>Session Storage"]
+        EmbeddedData["Embedded Data<br/>Roles & Platforms"]
+    end
+
+    subgraph Deployment["Deployment"]
+        Vercel["Vercel Platform"]
+        Serverless["Serverless Functions<br/>api/index.js"]
+        StaticFiles["Static Files<br/>client/dist"]
+    end
+
+    Client --> Frontend
+    Frontend --> Backend
+    Backend --> Services
+    Services --> AI
+    Services --> Storage
+    Backend --> Deployment
+    Deployment --> Vercel
+
+    Landing --> Router
+    Upload --> Router
+    MatchResult --> Router
+    Interview --> Router
+    Report --> Router
+
+    Router --> StateMgmt
+    Interview --> VoiceFeatures
+
+    API --> ResumeRoute
+    API --> RolesRoute
+    API --> MatchRoute
+    API --> InterviewRoute
+
+    ResumeRoute --> ResumeParser
+    MatchRoute --> EmbeddedData
+    InterviewRoute --> InterviewService
+
+    InterviewService --> OllamaService
+    InterviewService --> SessionMap
+    OllamaService --> OllamaAPI
+    OllamaAPI --> Model
